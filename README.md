@@ -6,6 +6,7 @@ covers data cleaning, feature engineering, a comparison of seven regression
 models, and a Streamlit app where you pick the route on a map.
 
 **[Live demo](https://nyc-taxi-trip-duration-prediction-mcfyenyegjyzfkskg9ppbw.streamlit.app)**
+![App](outputs/app_screenshot.png)
 
 | Best model | R² | MAE | RMSE |
 |---|---|---|---|
